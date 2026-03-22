@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vanilla Tetris</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-panel">
+        <div class="title-row">
+          <div>
+            <p class="eyebrow">HTML · CSS · JavaScript</p>
+            <h1>테트리스</h1>
+          </div>
+          <button id="start-button" class="primary-button">게임 시작</button>
+        </div>
+
+        <div class="play-area">
+          <canvas id="game-board" width="300" height="600" aria-label="테트리스 게임 보드"></canvas>
+
+          <aside class="sidebar">
+            <section class="card stats-card">
+              <h2>게임 정보</h2>
+              <dl>
+                <div>
+                  <dt>점수</dt>
+                  <dd id="score">0</dd>
+                </div>
+                <div>
+                  <dt>레벨</dt>
+                  <dd id="level">1</dd>
+                </div>
+                <div>
+                  <dt>라인</dt>
+                  <dd id="lines">0</dd>
+                </div>
+              </dl>
+            </section>
+
+            <section class="card next-card">
+              <h2>다음 블록</h2>
+              <canvas id="next-board" width="120" height="120" aria-label="다음 블록 미리보기"></canvas>
+            </section>
+
+            <section class="card controls-card">
+              <h2>조작 방법</h2>
+              <ul>
+                <li><kbd>←</kbd> <kbd>→</kbd> 좌우 이동</li>
+                <li><kbd>↑</kbd> 회전</li>
+                <li><kbd>↓</kbd> 빠르게 내리기</li>
+                <li><kbd>Space</kbd> 즉시 떨어뜨리기</li>
+                <li><kbd>P</kbd> 일시정지 / 재개</li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+
+        <p id="status-message" class="status-message">시작 버튼을 눌러 게임을 시작하세요.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
